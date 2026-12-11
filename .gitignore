@@ -1,3 +1,6 @@
+*.out
+*.in
+
 *.annot
 *.cmo
 *.cma
